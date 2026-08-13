@@ -1,0 +1,28 @@
+# Web prototype lives in a separate repo (comnts-prototype)
+web-preview/
+
+# Archives
+*.zip
+
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+Packages/
+Package.resolved
+
+# Cursor / IDE
+.cursor/
